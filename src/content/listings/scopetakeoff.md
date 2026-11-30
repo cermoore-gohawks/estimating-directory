@@ -37,7 +37,7 @@ The product is strongest in **concrete**: the vendor's concrete page lists assem
 
 The founder, Keaton Bandhoesingh (Marietta, Georgia), also runs Foundation Construction Group, a concrete and masonry subcontracting company. ScopeTakeoff markets itself as built by a sub for subs, not as a GC project-management suite.
 
-It is not an estimate-and-invoice phone app. If you mostly quote residential service work without plans, compare [Joist](../joist/). For Windows desktop takeoff with long-standing trade plugins, see [PlanSwift](../planswift/). For a broader cloud takeoff platform with a free tier, see [STACK](../stack/). For lower-cost browser takeoff without ScopeTakeoff's pre-built trade SOV workflow, see [zzTakeoff](../zztakeoff/).
+It is not an estimate-and-invoice phone app. If you mostly quote residential service work without plans, compare [Joist](../joist/). For Windows desktop takeoff with long-standing trade plugins, see [PlanSwift](../planswift/). For a broader cloud takeoff platform with a free tier, see [STACK](../stack/). For lower-cost browser takeoff without ScopeTakeoff's pre-built trade SOV workflow, see [zzTakeoff](../zztakeoff/). If you'd rather have a desktop program on Windows or Mac with a built-in cost database and a ready-made Concrete Bundle, see [TradeTek](../tradetek/).
 
 ## Who it's for
 
