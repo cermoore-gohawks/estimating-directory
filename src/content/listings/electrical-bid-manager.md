@@ -42,7 +42,7 @@ EBM doesn't have its own PDF measuring engine. For digital plans it links with [
 
 Electrical contractors and estimators bidding residential, commercial, and industrial jobs from plans, from one-person shops to companies with several estimators sharing a database. The Pro edition adds specialty databases for pole line, high voltage, explosion proof, and fire alarm work.
 
-A poor fit for Mac users, multi-trade general contractors, and service electricians who need quoting, scheduling, and invoicing in one app.
+A poor fit for Mac users, multi-trade general contractors, and service electricians who need quoting, scheduling, and invoicing in one app. Larger commercial shops with a dedicated estimator often also look at [McCormick](../mccormick/), which has built-in PDF takeoff and a bigger assembly database but doesn't publish prices.
 
 ## Pricing (verified November 9, 2026)
 

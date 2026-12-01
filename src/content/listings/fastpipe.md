@@ -56,7 +56,7 @@ FastEST says FastPIPE is for "commercial and industrial contractors," and that i
 
 On r/estimators, plumbing estimators recommend it for fixture counts and full piping takeoffs. One 2025 commenter warned that both the FastEST and MCAA labor rates "require a ton of tweaking" (for example, turning hanger labor down) before bids come out right.
 
-It's not built for residential service and repair quoting. For good/better/best service quotes from a price book, see [EstimateKit](../estimatekit/) or [Joist](../joist/). For a cheaper Windows estimator aimed at residential and light commercial plumbing and electrical, compare [TurboBid](../turbobid/). If you only need counts and lengths on plans, general takeoff tools like [PlanSwift](../planswift/) or [Bluebeam Revu](../bluebeam-revu/) cost less but don't come with a piping catalog.
+It's not built for residential service and repair quoting. For good/better/best service quotes from a price book, see [EstimateKit](../estimatekit/) or [Joist](../joist/). For a cheaper Windows estimator aimed at residential and light commercial plumbing and electrical, compare [TurboBid](../turbobid/). For a quote-only alternative that covers plumbing, mechanical, and electrical in one system with built-in takeoff, see [McCormick](../mccormick/). If you only need counts and lengths on plans, general takeoff tools like [PlanSwift](../planswift/) or [Bluebeam Revu](../bluebeam-revu/) cost less but don't come with a piping catalog.
 
 ## Pricing (checked November 15, 2026)
 
