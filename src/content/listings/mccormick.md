@@ -63,7 +63,7 @@ Alternatives on this site:
 - Service electricians, plumbers, and HVAC techs who quote at the kitchen table: [EstimateKit](../estimatekit/), [Housecall Pro](../housecall-pro/), or [Jobber](../jobber/).
 - If you only need counts and lengths from plans: [PlanSwift](../planswift/) or [Bluebeam Revu](../bluebeam-revu/).
 
-The product McCormick is most often compared with is [Trimble Accubid](../trimble-accubid/) (Classic or the cloud-based Anywhere), which is also quote-only. ConEst IntelliBid, also quote-only, is not listed here yet.
+The product McCormick is most often compared with is [Trimble Accubid](../trimble-accubid/) (Classic or the cloud-based Anywhere), which is also quote-only. [Conest IntelliBid](../conest-intellibid/), also quote-only, is the third big name and has the largest prebuilt electrical database of the three, per Conest.
 
 ## Pricing (checked December 1, 2026)
 

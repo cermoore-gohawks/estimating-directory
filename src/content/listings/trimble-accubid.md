@@ -64,7 +64,7 @@ Alternatives on this site:
 - Commercial plumbing and mechanical piping: [FastPIPE](../fastpipe/), which publishes its price.
 - If you only need counts and lengths from plans: [On-Screen Takeoff](../on-screen-takeoff/), [PlanSwift](../planswift/), or [Bluebeam Revu](../bluebeam-revu/).
 
-Not listed here yet: ConEst IntelliBid, the other product Accubid is most often compared with.
+The other product Accubid is most often compared with: [Conest IntelliBid](../conest-intellibid/), also quote-only, whose prebuilt electrical, low voltage, and datacom database is bigger by the vendors' own counts (140,000+ items vs. 42,000+).
 
 ## Pricing (checked December 2, 2026)
 
