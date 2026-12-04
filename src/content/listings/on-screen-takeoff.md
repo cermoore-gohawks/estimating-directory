@@ -40,7 +40,7 @@ Features ConstructConnect highlights:
 - **Overlay:** compare drawing revisions and spot changes.
 - **Auto Count:** count objects, annotations, and callouts by bitmap/pixel scanning.
 - **Takeoff BOOST:** ConstructConnect's AI suite, also used in PlanSwift and ConstructConnect Takeoff. It includes Auto Takeoff (automatic area, length, and count measurements, which the vendor says can give "initial takeoff data in as little as 30 seconds"), wall-type detection, Auto Link (sheet navigation shortcuts), and Auto Name (automatic page naming). We didn't test how accurate it is.
-- **Quick Bid integration:** OST feeds Quick Bid, ConstructConnect's estimating program. OST on its own measures; Quick Bid (or your own spreadsheet or estimating system) does the pricing.
+- **Quick Bid integration:** OST feeds [Quick Bid](../quick-bid/), ConstructConnect's estimating program. OST on its own measures; Quick Bid (or your own spreadsheet or estimating system) does the pricing.
 
 Since June 2026 (version 4.0.0.805), subscription users sign in with a named login instead of a license key. OST is still an installed desktop app and needs an internet connection.
 

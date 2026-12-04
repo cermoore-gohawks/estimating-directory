@@ -54,7 +54,7 @@ On Reddit, CCTO still gets little attention. In an August 2026 r/estimators thre
 
 Alternatives:
 
-- Same vendor, Windows desktop, quote-only: [On-Screen Takeoff](../on-screen-takeoff/) (heavier commercial takeoff, pairs with Quick Bid) or [PlanSwift](../planswift/) (assemblies and Excel-style estimating).
+- Same vendor, Windows desktop, quote-only: [On-Screen Takeoff](../on-screen-takeoff/) (heavier commercial takeoff, pairs with [Quick Bid](../quick-bid/) for pricing) or [PlanSwift](../planswift/) (assemblies and Excel-style estimating).
 - Cheaper browser takeoff without an annual lock-in: [zzTakeoff](../zztakeoff/), [Square Takeoff](../square-takeoff/), or [Mint Takeoff](../mint-takeoff/).
 - Other AI-assisted cloud takeoff: [Togal.AI](../togal-ai/) and [STACK](../stack/).
 - Commercial drywall and interiors subs who want takeoff and assembly-based estimating in one Windows program: [BuzzBID](../buzzbid/).

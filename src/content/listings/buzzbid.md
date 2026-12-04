@@ -41,7 +41,7 @@ It is not a browser tool. For cloud takeoff, compare [zzTakeoff](../zztakeoff/) 
 
 ## Who it's for
 
-Commercial Division 9 subcontractors (drywall, framing, ACT, plaster/EIFS) and fireproofing contractors, especially shops already running OST and Quick Bid. Reddit threads in r/estimators include drywall estimators who switched from OST/QB and describe it as harder to adopt at first but a better tool once set up.
+Commercial Division 9 subcontractors (drywall, framing, ACT, plaster/EIFS) and fireproofing contractors, especially shops already running OST and Quick Bid (see our [Quick Bid review](../quick-bid/) to compare). Reddit threads in r/estimators include drywall estimators who switched from OST/QB and describe it as harder to adopt at first but a better tool once set up.
 
 A poor fit for Mac-only offices, teams that require true cloud access without hosting a Windows VM, residential contractors, and trades outside Divisions 5–10.
 
