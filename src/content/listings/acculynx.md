@@ -35,7 +35,7 @@ AccuLynx (made by ExactLogix, Inc., based in Wisconsin) is **all-in-one business
 
 For estimating, the relevant pieces are:
 
-- **Measurement-driven estimates:** order EagleView, GAF QuickMeasure, or Geospan reports from inside AccuLynx, or sync Hover, RoofSnap, and RoofScope measurements. Measurements fill in the estimate automatically instead of being typed in. (Hover and RoofSnap need the paid AppConnections add-on.)
+- **Measurement-driven estimates:** order EagleView, GAF QuickMeasure, or Geospan reports from inside AccuLynx, or sync [Hover](../hover/), RoofSnap, and RoofScope measurements. Measurements fill in the estimate automatically instead of being typed in. (Hover and RoofSnap need the paid AppConnections add-on.)
 - **Live supplier pricing:** pull your real-time account pricing from ABC Supply, QXO, or SRS Distribution into each estimate, then place the material order directly from the job.
 - **Templates and margins:** build estimates from templates or from scratch, adjust waste factors per line item, add labor and other trades, and set your profit margin with a slider. The vendor says it uses custom calculations from the full measurement data rather than only pricing per square.
 - **Mobile estimating:** the AccuLynx Field App can build estimates on site, calculate material, labor, and margin, and present proposals with financing options. Creating proposals and collecting signatures in the app requires the **Smart(er) Docs** add-on.
@@ -53,6 +53,7 @@ Alternatives:
 
 - For a roofing CRM with built-in SumoQuote estimating, a free trial, and more flexible workflows, see [JobNimbus](../jobnimbus/).
 - For cheaper roof measurement reports plus proposals with published prices, see [Roofr](../roofr/).
+- For phone-scan 3D measurements of the whole exterior (roof, siding, windows), see [Hover](../hover/).
 - For DIY roof sketching and measurement reports for small crews, see [RoofSnap](../roofsnap/) (which also syncs into AccuLynx).
 
 ## Pricing (checked November 19, 2026)
