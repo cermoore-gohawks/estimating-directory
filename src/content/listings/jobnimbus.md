@@ -35,7 +35,7 @@ JobNimbus is a CRM and project-management platform for roofing and exterior cont
 
 On the estimating side, the vendor lists branded homeowner proposals, good/better/best pricing options, supplier-integrated material pricing, digital signatures, and monthly-payment financing offered inside the proposal. You can build and sign estimates in the mobile app on site. Around that, JobNimbus covers leads and appointments, customizable job boards, automations, crew scheduling, production tracking, invoices, JobNimbus Payments, and reporting.
 
-It doesn't measure roofs itself. Pair it with a measurement report or tool; if you want measurements and quoting in one lighter app, compare [Roofr](../roofr/) or [RoofSnap](../roofsnap/).
+It doesn't measure roofs itself. Pair it with a measurement report or tool; if you want measurements and quoting in one lighter app, compare [Roofr](../roofr/) or [RoofSnap](../roofsnap/). For a pay-per-report aerial measurement that many insurance workflows expect, see [EagleView](../eagleview/).
 
 ## Who it's for
 
