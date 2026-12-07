@@ -47,7 +47,7 @@ EagleView is not an estimating program by itself. It supplies the measurements, 
 
 Residential and commercial roofers, siding and gutter contractors, and insurance-restoration teams who want measurements before the first site visit. In a March 2026 r/Roofing thread, an insurance contractor said they "pull EV on every job," and several roofers said they quote from EagleView or Roofr and then field-measure before production. If you only do retail reroofs and watch every dollar, see the alternatives below first.
 
-Alternatives on this site: [Roofr](../roofr/) (roof reports plus proposals and CRM), [RoofSnap](../roofsnap/) (DIY measuring or ordered reports from $13), and [Hover](../hover/) (phone-scan 3D model of the whole exterior when you're already on site). GAF QuickMeasure ($20 per single-family report, $18 for GAF Master Elite contractors) is the most common cheaper aerial option mentioned on Reddit.
+Alternatives on this site: [Roofr](../roofr/) (roof reports plus proposals and CRM), [RoofSnap](../roofsnap/) (DIY measuring or ordered reports from $13), and [Hover](../hover/) (phone-scan 3D model of the whole exterior when you're already on site). [GAF QuickMeasure](../gaf-quickmeasure/) ($20 per single-family report, $18 for GAF Master Elite contractors) is the most common cheaper aerial option mentioned on Reddit.
 
 ## Pricing (checked December 6, 2026)
 

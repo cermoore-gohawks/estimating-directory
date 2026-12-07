@@ -48,7 +48,7 @@ What it does, per Hover's product and pricing pages:
 
 Residential exterior contractors (roofing, siding, windows, gutters) and remodelers who visit the house before they bid and want one scan to cover the whole exterior. It's especially useful for siding, for roofs hidden by trees, and for insurance work. One r/Roofing user (March 2026) said Hover is the only measurement source one carrier accepts on their claims. Hover also markets to restoration contractors, home builders (through blueprint uploads), and small businesses that want to "start free, then scale into Pro."
 
-If you mostly bid roof replacements from the office, aerial reports are cheaper and faster to order: compare [Roofr](../roofr/) ($19 per report), [RoofSnap](../roofsnap/), and [EagleView](../eagleview/) ($18 Bid Perfect, Premium from $32.75). If you need a roofing CRM to run the whole job, Hover integrates with tools like [AccuLynx](../acculynx/) and [JobNimbus](../jobnimbus/) rather than replacing them.
+If you mostly bid roof replacements from the office, aerial reports are cheaper and faster to order: compare [Roofr](../roofr/) ($19 per report), [RoofSnap](../roofsnap/), [GAF QuickMeasure](../gaf-quickmeasure/) ($20 per single-family report, $18 for GAF Master Elite), and [EagleView](../eagleview/) ($18 Bid Perfect, Premium from $32.75). If you need a roofing CRM to run the whole job, Hover integrates with tools like [AccuLynx](../acculynx/) and [JobNimbus](../jobnimbus/) rather than replacing them.
 
 ## Pricing (checked December 5, 2026)
 
