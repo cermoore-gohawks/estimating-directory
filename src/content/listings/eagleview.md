@@ -39,7 +39,7 @@ Report types, per EagleView's residential reports and pricing pages:
 - **Premium roof report:** full measurements for ordering materials. Roof area and facets, valleys, ridges and hips, rakes and eaves, and a pitch diagram. EagleView pitches it as the upgrade after you win the bid with Bid Perfect.
 - **Gutter, Walls, and Walls, Windows & Doors:** siding and masonry measurements, fascia, wall facets, 3D wall and elevation diagrams, and window and door measurements.
 - **Full House:** roof, walls, windows, doors, and penetrations in one report.
-- **Eagleview One:** a separate subscription platform with interactive 3D models, custom reports for parts of a property, and PDF, JSON, DXF, and ESX (Xactimate) output. Sold through sales only.
+- **Eagleview One:** a separate subscription platform with interactive 3D models, custom reports for parts of a property, and PDF, JSON, DXF, and ESX ([Xactimate](../xactimate/)) output. Sold through sales only.
 
 EagleView is not an estimating program by itself. It supplies the measurements, and you build the estimate in your CRM or estimating tool. Many of those (AccuLynx, Jobber, CompanyCam, and others) let you order EagleView reports from inside a job.
 

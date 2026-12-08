@@ -39,7 +39,7 @@ GAF QuickMeasure is a roof measurement report service from GAF, the shingle manu
 - **Past views and multiple angles,** to see how the roof may have changed over time.
 - **PDF, XML, and DXF files.** Multi-family and commercial orders also get a multiple-building summary. Commercial orders can pin up to 30 buildings, and each one is a separate report and charge.
 
-GAF also sells two add-ons from the same ordering site. One is **local building codes plus up to 10 years of hail and wind history** ($10). The other is **GAF ScopeConnect** ($99), a single-family full roof replacement insurance estimate written by Xactimate-certified or Cotality (Symbility)-trained estimators and delivered within 24 hours. It comes in PDF and ESX format for Xactimate, or PDF for Symbility. ScopeConnect doesn't include a full measurement report, but GAF sells a bundle with one.
+GAF also sells two add-ons from the same ordering site. One is **local building codes plus up to 10 years of hail and wind history** ($10). The other is **GAF ScopeConnect** ($99), a single-family full roof replacement insurance estimate written by Xactimate-certified or Cotality (Symbility)-trained estimators and delivered within 24 hours. It comes in PDF and ESX format for [Xactimate](../xactimate/), or PDF for Symbility. ScopeConnect doesn't include a full measurement report, but GAF sells a bundle with one.
 
 QuickMeasure is not estimating software. It supplies the measurements, and you build the estimate in your CRM or estimating tool.
 

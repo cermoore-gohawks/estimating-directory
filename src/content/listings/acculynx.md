@@ -89,7 +89,7 @@ Notes:
 
 ## Ownership note
 
-In July 2025 Verisk, the company behind the Xactimate insurance estimating software, agreed to buy AccuLynx for $2.35 billion. Verisk tried to terminate the deal in December 2025 after the FTC's review ran past the deadline. The Delaware Court of Chancery ruled the termination invalid in August 2026, and the Delaware Supreme Court affirmed on October 23, 2026. Verisk must keep pursuing FTC clearance, and says "there is no guarantee that the transaction will be completed." Some roofing contractors have objected to Xactimate's owner holding their business data. If you sign up, watch for changes to pricing, integrations, or data terms if the deal closes.
+In July 2025 Verisk, the company behind the [Xactimate](../xactimate/) insurance estimating software, agreed to buy AccuLynx for $2.35 billion. Verisk tried to terminate the deal in December 2025 after the FTC's review ran past the deadline. The Delaware Court of Chancery ruled the termination invalid in August 2026, and the Delaware Supreme Court affirmed on October 23, 2026. Verisk must keep pursuing FTC clearance, and says "there is no guarantee that the transaction will be completed." Some roofing contractors have objected to Xactimate's owner holding their business data. If you sign up, watch for changes to pricing, integrations, or data terms if the deal closes.
 
 ## What we couldn't verify
 
