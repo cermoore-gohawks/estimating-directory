@@ -42,7 +42,7 @@ For estimating, the relevant pieces are:
 - **The Home Depot catalog:** search Home Depot products inside a quote and add them with current pricing and stock at stores within 50 miles of your business address (national online price otherwise). Available in the US on all four plans; you can connect a Pro Xtra account to see your Pro Xtra pricing.
 - **Consumer financing** through Wisetack, offered on the quote.
 
-It does **not** do plan takeoff. Jobber's help center says to measure a property by opening it in Google Maps satellite view, using "Measure distance," and typing the result into a custom field, or to connect Deep Lawn (a separate account) for automatic lawn, building, driveway, and walkway square footage.
+It does **not** do plan takeoff. Jobber's help center says to measure a property by opening it in Google Maps satellite view, using "Measure distance," and typing the result into a custom field, or to connect Deep Lawn (a separate account) for automatic lawn, building, driveway, and walkway square footage. Commercial landscape and snow contractors can also use [SiteRecon](../siterecon/), which lists a direct Jobber integration for attaching aerial property maps and measurements to quotes (from $39/mo plus $1 per acre).
 
 ## Who it's for
 

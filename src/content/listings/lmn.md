@@ -40,7 +40,7 @@ Around the estimate, LMN covers a landscaper-focused CRM, SMS messaging, a custo
 
 **Real-time job costing**, equipment and material costing, files and photos on documents, and Zapier are Professional-plan features.
 
-It is not a takeoff tool. If you bid commercial work from drawings, measure in [STACK](../stack/), [PlanSwift](../planswift/), or [zzTakeoff](../zztakeoff/) first.
+It is not a takeoff tool. If you bid commercial work from drawings, measure in [STACK](../stack/), [PlanSwift](../planswift/), or [zzTakeoff](../zztakeoff/) first. For maintenance and snow bids measured from aerial imagery, [SiteRecon](../siterecon/) maps turf, beds, and hardscape by service layer (from $39/mo plus $1 per acre) and says its browser agent can fill those measurements into LMN.
 
 ## Who it's for
 
