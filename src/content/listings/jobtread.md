@@ -49,7 +49,7 @@ Once a proposal is approved, the same budget drives purchase orders, change orde
 
 Residential remodelers, custom home builders, pool and outdoor-living builders, roofers, and specialty contractors, per the vendor's "Who we serve" pages. Capterra says all of its reviewers are small businesses, mostly in construction.
 
-On r/Contractor it's one of the most common answers when small remodelers ask what to run their business on. In a February 2026 thread ("Who is using Jobtread?"), users called it "amazing" and said they'd switched from Buildertrend and "haven't looked back," but also said it's "mid on phone" and that client documents and the budget-vs-selections setup were a struggle. One commenter who disclosed being part-owner of a JobTread integration partner was among the fans, and another said JobTread tried to upsell coaching, onsite training, and a QuickBooks advisor service. On r/Carpentry (2026), a finish carpenter said they'd been "loving the change" from spreadsheets, while another user called it "very clunky when you're on the road." (We ignored polished 2026 replies in other threads that read like promotion.)
+On r/Contractor it's one of the most common answers when small remodelers ask what to run their business on. In a February 2026 thread ("Who is using Jobtread?"), users called it "amazing" and said they'd switched from [Buildertrend](../buildertrend/) and "haven't looked back," but also said it's "mid on phone" and that client documents and the budget-vs-selections setup were a struggle. One commenter who disclosed being part-owner of a JobTread integration partner was among the fans, and another said JobTread tried to upsell coaching, onsite training, and a QuickBooks advisor service. On r/Carpentry (2026), a finish carpenter said they'd been "loving the change" from spreadsheets, while another user called it "very clunky when you're on the road." (We ignored polished 2026 replies in other threads that read like promotion.)
 
 Alternatives:
 
@@ -58,6 +58,7 @@ Alternatives:
 - For remodelers who want takeoff, estimates, 3D floor plans, and selections in one system (on a 12-month contract), see [Houzz Pro](../houzz-pro/).
 - For quick remodeling estimates from a built-in cost database, see [Clear Estimates](../clear-estimates/).
 - For simple quotes and invoices from your phone, see [Joist](../joist/).
+- For a quote-priced all-in-one with unlimited users, built-in takeoff, and deeper scheduling, selections, and client-portal tools, see [Buildertrend](../buildertrend/).
 - For dedicated takeoff, see [STACK](../stack/).
 
 ## Pricing (checked November 21, 2026)

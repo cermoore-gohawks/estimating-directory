@@ -36,6 +36,8 @@ Square Takeoff is cloud-based construction takeoff software. You upload digital 
 
 It sits between quick estimate apps and full takeoff suites. If you quote residential jobs without plans, an app like [Joist](../joist/) is simpler. If you want deeper takeoff features, compare [zzTakeoff](../zztakeoff/), [STACK](../stack/), or Windows-only [PlanSwift](../planswift/). Concrete and masonry subs who want trade assemblies at a lower flat monthly price should also look at [ScopeTakeoff](../scopetakeoff/). Residential builders who want takeoff tied to quotes, ordering, and scheduling can compare [Buildxact](../buildxact/).
 
+Square Takeoff is owned by Buildertrend, which bought it in 2021 and built it into [Buildertrend](../buildertrend/) as Buildertrend Takeoff. If you already use Buildertrend, check whether takeoff is in your plan before buying a separate Square Takeoff subscription.
+
 ## Who it's for
 
 The vendor says it's for "general contractors, subcontractors, estimators, suppliers." Its trade pages cover general contracting, concrete, drywall, plumbing, painting, framing, asphalt, insulation, landscaping, siding, flooring, roofing, masonry, electrical, and doors and windows. Capterra's vendor description pitches it to "small contractors, tradespeople and remodelers" who don't have dedicated estimating staff. Its customer quotes come from a large lumber dealer, a painting company, and a paving contractor.
@@ -71,5 +73,6 @@ Browser-based. The vendor says it works on "Windows, Mac or tablet" with no down
 - [Square Takeoff: How it works (features and FAQ)](https://www.squaretakeoff.com/how-it-works/)
 - [Square Takeoff free trial signup](https://www.squaretakeoff.com/signup/)
 - [Square Takeoff on Capterra](https://www.capterra.com/p/153039/Square-Takeoff/reviews/)
+- [Buildertrend blog: NEXT recap (Square Takeoff acquisition)](https://buildertrend.com/blog/buildertrend-next-recap/)
 - [r/estimators: opinions on Square Takeoff](https://www.reddit.com/r/estimators/comments/nw3z6z/new_to_estimators_and_opinions_on_square_takeoff/)
 - [r/AskContractors: estimating software too bloated?](https://www.reddit.com/r/AskContractors/comments/1tfk0z0/am_i_the_only_one_who_finds_a_lot_of_construction/)

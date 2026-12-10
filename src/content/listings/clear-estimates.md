@@ -54,7 +54,7 @@ If you just need quick quotes and invoices from your phone and price everything 
 | Plan | Billed monthly | Billed annually | Key inclusions (per vendor) |
 | --- | --- | --- | --- |
 | Standard | $79/mo | $59/mo | Unlimited AI estimates, e-signature, unlimited estimates and customers, line-item database, preloaded templates, payable invoices, quarterly labor and material rate updates, one login |
-| Pro | $119/mo | $99/mo | Everything in Standard, plus AI image and plan uploads, Buildertrend integration, CRM integrations via Zapier, custom filtering and reports, property data from ATTOM, additional users at $9/mo |
+| Pro | $119/mo | $99/mo | Everything in Standard, plus AI image and plan uploads, [Buildertrend](../buildertrend/) integration, CRM integrations via Zapier, custom filtering and reports, property data from ATTOM, additional users at $9/mo |
 | Franchise | from $249/mo | from $199/mo | Everything in Pro, plus custom branding, hosting on your website, custom feature development, and employee training. Priced by scope. |
 
 Every new account starts with a 30-day free trial. Clear Estimates' FAQ says the first payment isn't taken until the end of the first month and you won't be charged if you cancel before then. There's no contract and no setup fee, and you can cancel from your account.
