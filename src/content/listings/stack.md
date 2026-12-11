@@ -2,7 +2,7 @@
 name: STACK
 vendorUrl: https://www.stackct.com/
 trades: [general, concrete, electrical, plumbing, hvac, painting, landscaping, drywall, flooring, masonry, roofing]
-pricingSummary: "Takeoff & Estimate: Free plan (limited), Premium at $299/user/month billed annually, and Pro (price not shown in the page text we could read). All Takeoff & Estimate subscriptions are 12-month terms, paid upfront or monthly. Separate Build & Operate field product listed at $49/user/month."
+pricingSummary: "Takeoff & Estimate: Free plan (limited), Premium at $299/user/month billed annually, and Pro at $349/user/month. All Takeoff & Estimate subscriptions are 12-month terms, paid upfront or monthly. Separate Build & Operate field product listed at $49/user/month."
 startingPrice: 299
 startingPricePeriod: month
 startingPriceLabel: "Free plan; paid from $299/user/mo (billed annually)"
@@ -19,10 +19,10 @@ pros:
 cons:
   - "Paid plans are 12-month commitments, even if you pay monthly. At $299/user/month for Premium, that's a real annual cost for a 1–2 person shop."
   - "The free plan's 1-project-per-month and 50-measurement limits are too tight for anyone bidding regularly."
-  - "The Pro tier price wasn't shown in the pricing page text we could read, so you may need to contact sales to confirm it."
+  - "Pro, which adds worksheet-style estimating and proposals, is listed at $349/user/month, $50 more per user than Premium."
   - "Needs an internet connection for estimating work (STACK mentions offline access only for field use)."
 verdict: "STACK is the easiest serious takeoff tool to try because the free plan is real and it runs in any browser, Mac included. For a small sub bidding a few jobs a month it's a strong pick, but the annual commitment at $299/user/month for Premium means you should use the free plan and the 7-day Pro trial on live bids before you sign."
-lastVerified: 2026-10-26
+lastVerified: 2026-12-11
 publishedAt: 2026-10-26
 affiliateUrl: ""
 description: "STACK review for small contractors: free plan limits, $299/user/mo Premium pricing, cloud platform, trade tools, pros, cons, and verdict."
@@ -36,13 +36,13 @@ STACK is a cloud-based construction takeoff and estimating platform from STACK C
 
 STACK markets to specialty subcontractors, general contractors, suppliers, and owners. The vendor's FAQ lists concrete, drywall, flooring, insulation, landscaping, masonry, electrical, plumbing, mechanical, painting, roofing, and structural steel. Because it's browser-based, it's one of the few full takeoff tools that works on a Mac without Windows. Concrete, masonry, and drywall subs looking for a lower flat month-to-month seat with trade-specific assemblies and SOV export should also look at [ScopeTakeoff](../scopetakeoff/). Remodelers and small subs who only need basic area, length, and count takeoff with assemblies can compare [Square Takeoff](../square-takeoff/), which publishes month-to-month and annual prices. Estimators who want AI to make the first pass on interior areas, walls, and counts can compare [Togal.AI](../togal-ai/), which costs the same $299/user/month billed yearly but has no free plan.
 
-## Pricing (verified October 26, 2026)
+## Pricing (verified December 11, 2026)
 
 | Plan | Price | Key limits / features |
 | --- | --- | --- |
 | Free | $0 | 7 days of Pro first, then 1 active project/month, up to 300 plan pages, 50 measurements/project, core takeoff tools |
 | Premium | $299 per user/month, billed annually | Unlimited projects, pages, and measurements; full takeoff toolset; item and assembly library; drawing overlay; AI takeoffs; unlimited viewer seats |
-| Pro | **Not verified** (price wasn't in the page text we could read) | Everything in Premium plus worksheet-style estimating, STACK for Excel, regional BNI cost library, proposal generation; ERP connectors as an add-on |
+| Pro | $349 per user/month | Everything in Premium plus worksheet-style estimating, STACK for Excel, regional BNI cost library, proposal generation; ERP connectors as an add-on |
 
 - All Takeoff & Estimate subscriptions are **12-month terms**. You can pay upfront (STACK says this saves 20%) or spread the payments monthly.
 - STACK's main pricing page also lists **$49/user/month** for Build & Operate (plan viewing and markup, punch lists, daily reports) and **$348/user/month** for a combined takeoff + estimating + field package. Build & Operate offers a two-week free trial.
@@ -57,7 +57,6 @@ STACK markets to specialty subcontractors, general contractors, suppliers, and o
 
 ## What we couldn't verify
 
-- The Pro tier's published price.
 - Real-world speed or accuracy. This review is based on STACK's published documentation, not a hands-on test.
 
 ## Sources
