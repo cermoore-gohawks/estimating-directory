@@ -54,6 +54,7 @@ Alternatives on this site:
 - For residential estimating and takeoff with published plans, see [Buildxact](../buildxact/).
 - For remodelers who want takeoff, estimates, 3D floor plans, and selections, see [Houzz Pro](../houzz-pro/).
 - For quick remodeling estimates from a cost database (with a Buildertrend integration on its Pro plan), see [Clear Estimates](../clear-estimates/).
+- For specialty trade subs doing commercial work with AIA pay apps and QuickBooks Online job costing, see [Knowify](../knowify/), which publishes its prices.
 - If you only need plan takeoff, the standalone [Square Takeoff](../square-takeoff/) publishes its price ($249/month or $1,699/year).
 
 ## Pricing (checked December 10, 2026)

@@ -60,6 +60,7 @@ Alternatives:
 - For simple quotes and invoices from your phone, see [Joist](../joist/).
 - For a quote-priced all-in-one with unlimited users, built-in takeoff, and deeper scheduling, selections, and client-portal tools, see [Buildertrend](../buildertrend/).
 - For dedicated takeoff, see [STACK](../stack/).
+- For electrical, plumbing, HVAC, and other trade subs who want AIA billing and job costing synced with QuickBooks Online, see [Knowify](../knowify/) (from $99/mo billed yearly, no takeoff).
 
 ## Pricing (checked November 21, 2026)
 
