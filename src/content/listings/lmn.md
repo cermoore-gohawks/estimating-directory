@@ -48,7 +48,7 @@ LMN targets landscaping companies that are past the startup stage. The vendor po
 
 On r/landscaping it's often described as the default for job costing and budgets. One 14-employee company said it really likes the estimating but that "the onboarding process is lengthy," and a design-build user said the estimating templates are flexible but need customizing upfront. Another commenter called it "the best I've worked with but is out of range for small outfits." These are individual user reports, not our testing.
 
-For solo operators or small maintenance crews who just need quotes and invoices, [Joist](../joist/) costs far less.
+For solo operators or small maintenance crews who just need quotes and invoices, [Joist](../joist/) costs far less. If you want the same budget-first estimating with published pricing and a lighter setup, compare [SynkedUP](../synkedup/) (Starter $199/mo, or $179/mo billed annually, with the first 50 jobs free; Standard $399/mo).
 
 ## Pricing (verified November 4, 2026)
 

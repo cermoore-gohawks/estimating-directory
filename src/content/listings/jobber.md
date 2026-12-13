@@ -56,7 +56,7 @@ Alternatives:
 - HVAC, plumbing, and electrical shops outgrowing Jobber with a larger tech team can look at [FieldPulse](../fieldpulse/) (quote-only, no free trial).
 - For a cheaper estimate-and-invoice app without scheduling depth, see [Joist](../joist/).
 - For good/better/best quoting with starter trade price books, see [EstimateKit](../estimatekit/).
-- Landscape companies that want budget-based estimating and job costing should compare [LMN](../lmn/).
+- Landscape companies that want budget-based estimating and job costing should compare [LMN](../lmn/) or [SynkedUP](../synkedup/), which prices every estimate from your overhead and production rates (from $179/mo billed annually).
 - Remodelers who need budgets, job costing, and plan takeoff should look at [JobTread](../jobtread/) or [Buildxact](../buildxact/).
 
 ## Pricing (checked November 23, 2026)
