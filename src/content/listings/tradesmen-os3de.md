@@ -64,6 +64,7 @@ What estimators say on Reddit's r/estimators:
 Alternatives:
 
 - General takeoff with masonry assemblies at a published monthly price: [zzTakeoff](../zztakeoff/) (browser, from $49.99/user/mo) or [ScopeTakeoff](../scopetakeoff/) (concrete and masonry assemblies).
+- Browser takeoff with ready-made brick, CMU, and mortar calculators in a masonry cost template: [Kreo](../kreo/) (from $1,200/user/yr, billed annually).
 - Windows takeoff tools many masons build their own masonry assemblies in: [PlanSwift](../planswift/) and [On-Screen Takeoff](../on-screen-takeoff/).
 - If you mostly need areas and lengths and will price in Excel: [Bluebeam Revu](../bluebeam-revu/).
 
