@@ -51,6 +51,7 @@ Alternatives on this site:
 
 - For a budget-first all-in-one with built-in takeoff and a published per-user price, see [JobTread](../jobtread/).
 - For a low-cost all-in-one with flat company pricing and a free trial, see [Contractor Foreman](../contractor-foreman/).
+- For an all-in-one with published flat company prices, unlimited users on its top plan, and a Bluebeam Revu link for plan measurements, see [Projul](../projul/).
 - For residential estimating and takeoff with published plans, see [Buildxact](../buildxact/).
 - For remodelers who want takeoff, estimates, 3D floor plans, and selections, see [Houzz Pro](../houzz-pro/).
 - For quick remodeling estimates from a cost database (with a Buildertrend integration on its Pro plan), see [Clear Estimates](../clear-estimates/).

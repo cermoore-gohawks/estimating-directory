@@ -59,6 +59,7 @@ Alternatives:
 - For quick remodeling estimates from a built-in cost database, see [Clear Estimates](../clear-estimates/).
 - For simple quotes and invoices from your phone, see [Joist](../joist/).
 - For a quote-priced all-in-one with unlimited users, built-in takeoff, and deeper scheduling, selections, and client-portal tools, see [Buildertrend](../buildertrend/).
+- For flat company pricing with user caps instead of per-user fees, and month-to-month billing on every plan, see [Projul](../projul/) (from $199/mo billed yearly for up to 3 users).
 - For dedicated takeoff, see [STACK](../stack/).
 - For electrical, plumbing, HVAC, and other trade subs who want AIA billing and job costing synced with QuickBooks Online, see [Knowify](../knowify/) (from $99/mo billed yearly, no takeoff).
 

@@ -57,6 +57,7 @@ Alternatives:
 - For quick remodeling estimates from a built-in cost database, without job management, see [Clear Estimates](../clear-estimates/).
 - For dedicated plan takeoff and estimating, see [STACK](../stack/) or [PlanSwift](../planswift/).
 - For a budget-first all-in-one with built-in takeoff and one all-features price, see [JobTread](../jobtread/).
+- For a flat-rate all-in-one with formula-driven estimates and crew-entered Field Takeoffs (Pro plan), see [Projul](../projul/) (from $199/mo billed yearly for up to 3 users).
 - For simple quotes and invoices from your phone, see [Joist](../joist/).
 - For specialty trade subs who need AIA pay apps, job costing, and a two-way QuickBooks Online sync (no takeoff), see [Knowify](../knowify/).
 
