@@ -55,6 +55,7 @@ Alternatives:
 
 - Simpler all-in-ones with published prices and free trials: [Jobber](../jobber/) or [Housecall Pro](../housecall-pro/).
 - Just estimates and invoices on a phone: [Joist](../joist/).
+- A simple quote-to-invoice app for small electrical, plumbing, and HVAC crews with published per-user pricing: [Tradify](../tradify/) (from $47 per user/mo, 14-day trial).
 - Good/better/best quoting with starter trade price books at a flat price: [EstimateKit](../estimatekit/).
 - A ready-made flat-rate price book for HVAC, plumbing, and electrical: [Profit Rhino](../profit-rhino/).
 - Bidding electrical or plumbing work from plans: [TurboBid](../turbobid/), [Electrical Bid Manager](../electrical-bid-manager/), or [FastPIPE](../fastpipe/).

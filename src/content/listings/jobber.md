@@ -55,6 +55,7 @@ Alternatives:
 - For a similar all-in-one with good/better/best proposals, see [Housecall Pro](../housecall-pro/).
 - HVAC, plumbing, and electrical shops outgrowing Jobber with a larger tech team can look at [FieldPulse](../fieldpulse/) (quote-only, no free trial).
 - For a cheaper estimate-and-invoice app without scheduling depth, see [Joist](../joist/).
+- Solo electricians, plumbers, and HVAC techs who want a simple quote-to-invoice app with Xero or QuickBooks sync can compare [Tradify](../tradify/) ($47 to $61 per user/mo, month to month).
 - For a free-to-start all-in-one with 2 users on PRO TEAM at $58/mo (billed annually) and an AI estimating add-on, see [Contractor+](../contractor-plus/).
 - For good/better/best quoting with starter trade price books, see [EstimateKit](../estimatekit/).
 - Landscape companies that want budget-based estimating and job costing should compare [LMN](../lmn/) or [SynkedUP](../synkedup/), which prices every estimate from your overhead and production rates (from $179/mo billed annually).

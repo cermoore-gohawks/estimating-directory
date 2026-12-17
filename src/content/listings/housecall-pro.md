@@ -53,6 +53,7 @@ Alternatives:
 
 - For the closest all-in-one competitor, with a $29/month (annual) entry plan and Home Depot pricing built into quotes, see [Jobber](../jobber/).
 - For a simpler, cheaper estimate-and-invoice app, see [Joist](../joist/).
+- For a simple per-user quote, job, and invoice app built for electrical, plumbing, and HVAC trades, see [Tradify](../tradify/) (from $47 per user/mo, no contract).
 - For a cheaper all-in-one with a free plan and an AI estimating add-on that prices from your cost book and supplier prices, see [Contractor+](../contractor-plus/).
 - For good/better/best quoting with starter trade price books, see [EstimateKit](../estimatekit/).
 - For a standalone flat-rate book you can plug into other software, see [Profit Rhino](../profit-rhino/).
