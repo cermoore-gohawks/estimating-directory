@@ -53,6 +53,7 @@ Contractors ask about it constantly. In an r/Contractor thread ("Does anyone use
 Alternatives:
 
 - For a similar all-in-one with good/better/best proposals, see [Housecall Pro](../housecall-pro/).
+- For unlimited users priced by monthly job credits (Free plan for 1 user, paid from $29/mo), see [ServiceM8](../servicem8/).
 - HVAC, plumbing, and electrical shops outgrowing Jobber with a larger tech team can look at [FieldPulse](../fieldpulse/) (quote-only, no free trial).
 - For a cheaper estimate-and-invoice app without scheduling depth, see [Joist](../joist/).
 - Solo electricians, plumbers, and HVAC techs who want a simple quote-to-invoice app with Xero or QuickBooks sync can compare [Tradify](../tradify/) ($47 to $61 per user/mo, month to month).

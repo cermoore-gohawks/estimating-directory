@@ -49,7 +49,7 @@ FieldPulse isn't a takeoff tool. It doesn't measure plans, so it isn't a fit for
 
 FieldPulse's own pricing guides say it fits "established, team-based residential service businesses in the 7-to-50-technician range," with HVAC, plumbing, electrical, and garage door service as its main trades, and that "one-person operations usually have better alternatives." Capterra reports that 97% of its reviewers are small businesses.
 
-On Reddit, FieldPulse mostly comes up as a step up from lighter tools. In an r/electricians thread from a solo electrician leaving Jobber, one reply listed it among lighter alternatives alongside Kickserv, Markate, and ServiceM8. An r/washlife thread from April 2026 asked whether anyone else felt "limited with FieldPulse after a while" as jobs grew, and a reply from an HVAC company complained that its sales rep was slow to set up booking-portal arrival windows they were paying for.
+On Reddit, FieldPulse mostly comes up as a step up from lighter tools. In an r/electricians thread from a solo electrician leaving Jobber, one reply listed it among lighter alternatives alongside Kickserv, Markate, and [ServiceM8](../servicem8/). An r/washlife thread from April 2026 asked whether anyone else felt "limited with FieldPulse after a while" as jobs grew, and a reply from an HVAC company complained that its sales rep was slow to set up booking-portal arrival windows they were paying for.
 
 Alternatives:
 

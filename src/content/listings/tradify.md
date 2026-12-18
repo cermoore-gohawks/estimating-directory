@@ -50,6 +50,7 @@ We didn't find first-hand US Reddit threads about Tradify in r/electricians, r/P
 
 Compare it with:
 
+- [ServiceM8](../servicem8/): a similar AU-built quote-and-job app priced by monthly job credits with unlimited users (Free tier for 1 user; paid from $29/mo) instead of per-user fees.
 - [Jobber](../jobber/) and [Housecall Pro](../housecall-pro/): similar all-in-one field-service apps with US-focused features, from $29/mo and $59/mo (billed annually) for one user, with plans that bundle several users.
 - [Joist](../joist/): a cheaper, simpler estimate-and-invoice app (from $10/mo).
 - [Contractor+](../contractor-plus/): a free plan, and PRO TEAM covers 2 users for $58/mo billed annually.
