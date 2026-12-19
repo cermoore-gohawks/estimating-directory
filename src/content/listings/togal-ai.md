@@ -49,7 +49,7 @@ It doesn't do pricing, labor, or proposals itself. You take quantities into a sp
 
 ## Who it's for
 
-Togal says it's built for general contractors with dedicated estimators and for trade contractors in painting, drywall, framing, flooring, glass and glazing, windows, doors and hardware, and electrical.
+Togal says it's built for general contractors with dedicated estimators and for trade contractors in painting, drywall, framing, flooring, glass and glazing, windows, doors and hardware, and electrical. Windows desktop estimators who already use Excel or Sage Estimating can also access Togal.AI as a $1,800/user/yr add-on inside [eTakeoff Dimension](../etakeoff-dimension/).
 
 What estimators say on r/estimators lines up with that, with caveats:
 

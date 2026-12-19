@@ -46,7 +46,7 @@ Since June 2026 (version 4.0.0.805), subscription users sign in with a named log
 
 ## Who it's for
 
-ConstructConnect positions OST for general contractors and larger firms that need scalable takeoff and bid management, and says it's widely used by electrical, plumbing, HVAC, concrete, and drywall contractors. By the vendor's own comparison, its sibling PlanSwift is aimed more at trade contractors and small-to-mid-sized businesses.
+ConstructConnect positions OST for general contractors and larger firms that need scalable takeoff and bid management, and says it's widely used by electrical, plumbing, HVAC, concrete, and drywall contractors. By the vendor's own comparison, its sibling PlanSwift is aimed more at trade contractors and small-to-mid-sized businesses. Estimators who want a Windows desktop takeoff alternative with published annual pricing and multi-user database sharing can also compare [eTakeoff Dimension](../etakeoff-dimension/) ($795–$1,495/user/yr).
 
 On Reddit, OST comes up often among concrete and commercial estimators. In an r/Concrete thread about bidding curb, gutter, sidewalks, and driveways, the top reply recommended On-Screen Takeoff for its video tutorials and customizable outputs, used "for everything from full foundation and superstructure estimates to overlays for COs." In r/estimators, an estimator who does large concrete takeoffs at their day job called OST and PlanSwift "your best bet if you utilize assemblies and templates" but "premium price." Not everyone agrees on speed: another r/estimators user who runs both says PlanSwift is quicker for everyday actions like hiding takeoff elements and setting scale.
 
