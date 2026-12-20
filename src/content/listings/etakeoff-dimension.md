@@ -41,7 +41,7 @@ eTakeoff lists dedicated trade pages for general contractors, concrete, masonry,
 
 It fits best when:
 
-- **You already price bids in Excel or Sage Estimating** and want a dedicated Windows takeoff engine rather than paying for a full project-management suite.
+- **You already price bids in Excel or Sage Estimating** and want a dedicated Windows takeoff engine rather than paying for a full project-management suite. (If you want takeoff to live directly inside Excel as native workbook formulas at a lower entry price, compare [BidScreen XL](../bidscreen-xl/) at $400/yr rented or $799 + $199/yr Full Serve.)
 - **Multiple estimators share the same bid set** and need client/server multi-user access instead of passing local files back and forth.
 - **You want PlanSwift-class desktop speed at a lower published annual rate.** Compared with [PlanSwift](../planswift/) ($2,000–$3,000/yr per seat) and [On-Screen Takeoff](../on-screen-takeoff/) (quote-only), Dimension publishes both of its annual tiers ($795 and $1,495/user/yr) and lets shops mix Advanced and Premier seats.
 - **You want AI floor-plan takeoff inside a desktop workflow.** Shops evaluating [Togal.AI](../togal-ai/) ($299/user/mo billed yearly standalone) can also buy Togal.AI as a $1,800/user/yr add-on inside eTakeoff Dimension (bringing a combined Advanced + Togal seat to $2,595/user/yr or Premier + Togal to $3,295/user/yr).
