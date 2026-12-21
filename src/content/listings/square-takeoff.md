@@ -42,6 +42,8 @@ Square Takeoff is owned by Buildertrend, which bought it in 2021 and built it in
 
 The vendor says it's for "general contractors, subcontractors, estimators, suppliers." Its trade pages cover general contracting, concrete, drywall, plumbing, painting, framing, asphalt, insulation, landscaping, siding, flooring, roofing, masonry, electrical, and doors and windows. Capterra's vendor description pitches it to "small contractors, tradespeople and remodelers" who don't have dedicated estimating staff. Its customer quotes come from a large lumber dealer, a painting company, and a paving contractor.
 
+Trade subcontractors who want cheaper browser takeoff with concurrent licensing and push-to-quote links to ServiceM8, QuickBooks Online, or Xero can compare [Groundplan](../groundplan/) ($75/month or $750/year per concurrent licence, 7-day free trial).
+
 ## Pricing (verified November 11, 2026)
 
 From Square Takeoff's pricing page, in USD. The vendor says all features are in every plan:

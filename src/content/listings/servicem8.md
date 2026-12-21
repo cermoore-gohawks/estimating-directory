@@ -57,6 +57,7 @@ Compare it with:
 - [FieldPulse](../fieldpulse/): a deeper, quote-only platform aimed at larger 7–50 technician HVAC, plumbing, and electrical shops.
 - [Joist](../joist/): simpler and cheaper if you only want mobile estimates and invoices without dispatch or job cards.
 - If you bid new construction from blueprints, look at a dedicated takeoff tool such as [TurboBid](../turbobid/), [Electrical Bid Manager](../electrical-bid-manager/), [FastPIPE](../fastpipe/), or [PlanSwift](../planswift/).
+- [Groundplan](../groundplan/): browser-based plan takeoff ($75/month or $750/year per concurrent licence) that integrates with ServiceM8 to push counted and measured quantities into a job.
 
 ## Pricing (checked December 18, 2026)
 
