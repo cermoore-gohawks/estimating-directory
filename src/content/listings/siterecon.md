@@ -43,7 +43,7 @@ Ways to measure, per SiteRecon:
 
 The **Plato** mobile app adds field tools: geotagged photo, video, and voice-to-text notes pinned to the map, service-issue tracking with crew tagging, and site audit and quality reports. Unlimited site audits are a Teams-plan feature.
 
-SiteRecon is not plan (PDF) takeoff software, and it doesn't replace a CRM, scheduler, or invoicing tool.
+SiteRecon is not plan (PDF) takeoff software, and it doesn't replace a CRM, scheduler, or invoicing tool. If you need 3D cut-and-fill earthwork volumes from grading plans, CAD files, or survey data rather than 2D aerial areas, look at [Kubla Cubed](../kubla-cubed/) (Free Lite edition; Pro $295/yr or $741 perpetual).
 
 ## Who it's for
 
