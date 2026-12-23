@@ -42,7 +42,7 @@ It's a bigger tool than a pure takeoff app. If you only need to measure plans, c
 
 The vendor pitches it to "residential builders, remodelers and trades" and says it's used by over 7,000 construction companies. Its customer stories are mostly remodelers, kitchen-and-bath shops, and small home builders. The Foundation plan is aimed at "builders, general contractors and trades who want to win more jobs," Pro at contractors managing multiple projects and teams, and Master at "established builders."
 
-If you also want scheduling, selections, purchase orders, and job costing in the same system, compare [JobTread](../jobtread/) (one all-features plan, no free trial) and [Contractor Foreman](../contractor-foreman/).
+If you also want scheduling, selections, purchase orders, and job costing in the same system, compare [JobTread](../jobtread/) (one all-features plan, no free trial) and [Contractor Foreman](../contractor-foreman/). Home builders and remodelers who want pre-built assemblies and supplier bid requests, with unlimited users at one flat price per location, can also compare [Estimator360](../estimator360/) ($250/mo, or $2,400/yr; 21-day trial).
 
 ## Pricing (verified November 12, 2026)
 

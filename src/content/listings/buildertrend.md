@@ -53,6 +53,7 @@ Alternatives on this site:
 - For a low-cost all-in-one with flat company pricing and a free trial, see [Contractor Foreman](../contractor-foreman/).
 - For an all-in-one with published flat company prices, unlimited users on its top plan, and a Bluebeam Revu link for plan measurements, see [Projul](../projul/).
 - For residential estimating and takeoff with published plans, see [Buildxact](../buildxact/).
+- For home builders and remodelers who want assembly-based estimating that flows into proposals, schedules, material lists, and invoices, with unlimited users at a published flat price, see [Estimator360](../estimator360/) ($250/mo per location, or $2,400/yr; 21-day trial).
 - For remodelers who want takeoff, estimates, 3D floor plans, and selections, see [Houzz Pro](../houzz-pro/).
 - For quick remodeling estimates from a cost database (with a Buildertrend integration on its Pro plan), see [Clear Estimates](../clear-estimates/).
 - For specialty trade subs doing commercial work with AIA pay apps and QuickBooks Online job costing, see [Knowify](../knowify/), which publishes its prices.

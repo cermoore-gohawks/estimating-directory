@@ -55,6 +55,7 @@ Alternatives:
 
 - For a cheaper all-in-one with tiered, flat company pricing and a free trial, see [Contractor Foreman](../contractor-foreman/).
 - For residential estimating and takeoff with a free plan and a 14-day trial, see [Buildxact](../buildxact/).
+- For home builders and remodelers who want assembly-based estimating with unlimited users at one flat price per location, see [Estimator360](../estimator360/) ($250/mo, or $2,400/yr; 21-day trial).
 - For remodelers who want takeoff, estimates, 3D floor plans, and selections in one system (on a 12-month contract), see [Houzz Pro](../houzz-pro/).
 - For quick remodeling estimates from a built-in cost database, see [Clear Estimates](../clear-estimates/).
 - For simple quotes and invoices from your phone, see [Joist](../joist/).
