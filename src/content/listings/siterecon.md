@@ -51,7 +51,7 @@ SiteRecon lists landscape maintenance, lawn care, snow removal, landscape constr
 
 Demand for this kind of tool rose in 2026. Go iLawn, for a decade the measuring tool most lawn and snow contractors named, now redirects to Aspire's PropertyIntel, which lists no prices. Attentive.ai's Automeasure now redirects to Beam AI, which third-party guides say sells landscaping takeoffs from $10K a year. That leaves SiteRecon as one of the few commercial-grade options with prices on the page.
 
-How it fits with other tools on this site: [LMN](../lmn/) and [Jobber](../jobber/) handle estimating, scheduling, and invoicing but don't measure from aerial imagery themselves. SiteRecon lists a direct Jobber integration and says its browser agent can fill measurements into LMN and Aspire. If you bid landscape work from construction drawings instead of aerial photos, use a plan takeoff tool like [STACK](../stack/) or [PlanSwift](../planswift/).
+How it fits with other tools on this site: [LMN](../lmn/) and [Jobber](../jobber/) handle estimating, scheduling, and invoicing but don't measure from aerial imagery themselves. SiteRecon lists a direct Jobber integration and says its browser agent can fill measurements into LMN and Aspire. For smaller exterior or lawn crews that want manual satellite outlining built directly into a quoting CRM rather than automated commercial takeoffs, compare [QuoteIQ](../quoteiq/) (MapMeasure Pro starts on Beginner at $99.99/mo). If you bid landscape work from construction drawings instead of aerial photos, use a plan takeoff tool like [STACK](../stack/) or [PlanSwift](../planswift/).
 
 ## Pricing (checked December 9, 2026)
 
