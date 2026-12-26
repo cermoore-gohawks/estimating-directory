@@ -52,6 +52,7 @@ Contractors ask about it often. In an r/Construction thread ("Is housecall worth
 Alternatives:
 
 - For the closest all-in-one competitor, with a $29/month (annual) entry plan and Home Depot pricing built into quotes, see [Jobber](../jobber/).
+- If you need scaled on-site CAD drawings and automated material takeoffs that push directly back into Housecall Pro estimates, see [ArcSite](../arcsite/) (Takeoff from $99/mo annual, native Housecall Pro integration).
 - For a mobile-first all-in-one that bundles satellite property measuring (MapMeasure Pro) and photo documentation from $99.99/mo (Essentials from $29.99/mo), see [QuoteIQ](../quoteiq/).
 - For a simpler, cheaper estimate-and-invoice app, see [Joist](../joist/).
 - For unlimited-user pricing based on monthly job credits (Free plan for 1 user, paid from $29/mo), see [ServiceM8](../servicem8/).
