@@ -62,6 +62,8 @@ It fits best if:
 
 On r/estimators, opinions are mixed. A multi-family estimator said it "does multi-family well, handles rolled goods and does a decent job on wall tile." Several commercial estimators who have used both prefer [MeasureSquare](../measuresquare/), reporting that RFMS Measure crashes on larger commercial jobs and that a reported bug took months to fix. One 2024 poster said prices have gone up since the acquisition without matching product improvements.
 
+Small residential shops that want carpet seam layouts in a browser at a flat company price, rather than per seat, can also compare [FlooringFlow](../flooringflow/), a newer browser-based option with a free plan and paid plans from $89.99/mo.
+
 If you don't need flooring-specific roll and seam layout, general takeoff tools like [PlanSwift](../planswift/) or [Bluebeam Revu](../bluebeam-revu/) can measure areas from plans. For whole-job remodel pricing that includes flooring, see [Clear Estimates](../clear-estimates/).
 
 ## Pricing (checked November 16, 2026)

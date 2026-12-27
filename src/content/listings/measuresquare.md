@@ -41,7 +41,7 @@ General takeoff tools like [PlanSwift](../planswift/) and [Bluebeam Revu](../blu
 
 Flooring retailers and showroom salespeople measuring homes, flooring installers and subcontractors, and commercial or multi-family flooring estimators bidding from plans. The Stone & Tile edition targets fabricators and tile contractors doing countertops and cut-to-size work.
 
-A poor fit for multi-trade contractors who only occasionally price flooring, and for Mac-only offices that need the desktop edition. Multi-trade residential contractors who want scaled iPad floor plans and automated material lists across flooring, concrete, fencing, and MEP work can also compare [ArcSite](../arcsite/) (Takeoff from $99/mo annual, native Apple Silicon and iPadOS support).
+A poor fit for multi-trade contractors who only occasionally price flooring, and for Mac-only offices that need the desktop edition. Mac-based residential flooring shops that want browser takeoff, carpet cut plans, and flat per-company pricing can compare [FlooringFlow](../flooringflow/) (free plan, Pro $89.99/mo for one user, Team $169.99/mo for up to five). Multi-trade residential contractors who want scaled iPad floor plans and automated material lists across flooring, concrete, fencing, and MEP work can also compare [ArcSite](../arcsite/) (Takeoff from $99/mo annual, native Apple Silicon and iPadOS support).
 
 ## Pricing (verified November 8, 2026)
 
