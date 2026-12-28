@@ -53,7 +53,7 @@ Alternatives on this site:
 
 ## Pricing (checked December 28, 2026)
 
-Trimble sells Estimation MEP Pro as "One simple subscription" through its store (SKU BN-SB-ESTMEP-PRO-EC). The price on the buy page is loaded by script, and we couldn't capture it. Pelles's MEP estimating guide (updated December 17, 2026) lists **$1,950 per user per year (US)**. We haven't confirmed this on Trimble's page, so check it at checkout.
+Trimble sells Estimation MEP Pro as "One simple subscription" through its store (SKU BN-SB-ESTMEP-PRO-EC). The store data lists the purchase terms as "Annual, prepaid," priced "per user / year." The price on the buy page is loaded by script, and we couldn't capture it. Pelles's MEP estimating guide (updated December 17, 2026) lists **$1,950 per user per year (US)**. We haven't confirmed this on Trimble's page, so check it at checkout.
 
 Included per Trimble: full access to the latest version, 24/5 support via My Trimble and email, automatic updates and security patches, an online knowledge base and onboarding videos, and unlimited storage. We found no free trial or free plan.
 
