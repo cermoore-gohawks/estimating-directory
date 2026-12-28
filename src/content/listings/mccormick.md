@@ -60,6 +60,7 @@ Alternatives on this site:
 
 - Electrical contractors who want published prices: [Electrical Bid Manager](../electrical-bid-manager/) (editions from $1,549) or the cheaper, residential-leaning [TurboBid](../turbobid/).
 - Commercial plumbing and mechanical piping: [FastPIPE](../fastpipe/), which publishes its price ($4,995 or $250/mo) and offers a 60-day money-back guarantee.
+- A browser-based electrical/MEP option you can buy online instead of through a sales quote: [Trimble Estimation MEP Pro](../trimble-estimation-mep-pro/).
 - Service electricians, plumbers, and HVAC techs who quote at the kitchen table: [EstimateKit](../estimatekit/), [Housecall Pro](../housecall-pro/), or [Jobber](../jobber/).
 - If you only need counts and lengths from plans: [PlanSwift](../planswift/) or [Bluebeam Revu](../bluebeam-revu/).
 

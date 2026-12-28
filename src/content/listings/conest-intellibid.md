@@ -67,6 +67,7 @@ Alternatives on this site:
 
 - The two products it's most often compared with: [Trimble Accubid](../trimble-accubid/) (Classic or cloud-based Anywhere) and [McCormick](../mccormick/). Both are also quote-only.
 - Electrical contractors who want published prices: [Electrical Bid Manager](../electrical-bid-manager/) or the residential-leaning [TurboBid](../turbobid/).
+- A browser-based electrical/MEP option you can buy online instead of through a sales quote: [Trimble Estimation MEP Pro](../trimble-estimation-mep-pro/).
 - If you only need counts and lengths from plans: [Bluebeam Revu](../bluebeam-revu/), [On-Screen Takeoff](../on-screen-takeoff/), or [PlanSwift](../planswift/).
 - Service electricians who quote on site: [EstimateKit](../estimatekit/) or [Housecall Pro](../housecall-pro/).
 

@@ -45,7 +45,7 @@ What it does, per Trimble's product pages and datasheets:
 - **Takeoff (LiveCount):** cloud-based graphical takeoff with a two-way link to the estimate, AutoCount symbol recognition, drawing compare, filtering, and multi-user work on one drawing set. Trimble says AI-powered takeoff on Classic is "only available with the Accubid Classic Estimating Essentials Hosted subscription." Anywhere also lists LiveCount AI and Auto Count.
 - **Pricing data:** TRA-SER (Trade Service) product and pricing content plus Supplier Xchange for bid-time quotes from local suppliers. Trade Service pricing comes with Anywhere. On Classic, TRA-SER is a separate product unless you buy the Estimating Essentials bundle.
 - **Change orders:** Accubid ChangeOrder (sold separately for Classic, or ChangeOrder Pro inside Estimating Essentials). Change management is built into Anywhere.
-- **Extras in the subscriptions:** Submittal Manager, Advanced Image Manager (AIM) for organizing plan PDFs, Trimble Connect, and preview access to Trimble Estimation MEP Pro, Trimble's newer web-based estimating software. Anywhere also offers APIs for pulling estimate data into other systems.
+- **Extras in the subscriptions:** Submittal Manager, Advanced Image Manager (AIM) for organizing plan PDFs, Trimble Connect, and preview access to [Trimble Estimation MEP Pro](../trimble-estimation-mep-pro/), Trimble's newer web-based estimating software. Anywhere also offers APIs for pulling estimate data into other systems.
 
 ## Who it's for
 
