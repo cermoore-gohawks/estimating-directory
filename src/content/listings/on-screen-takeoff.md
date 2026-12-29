@@ -57,6 +57,7 @@ Alternatives:
 - Browser-based, works on Mac, much cheaper: [zzTakeoff](../zztakeoff/), [Square Takeoff](../square-takeoff/), or [Mint Takeoff](../mint-takeoff/) for basic lengths, areas, and counts.
 - Cloud takeoff with estimating and proposals: [STACK](../stack/).
 - AI-first cloud takeoff: [Togal.AI](../togal-ai/).
+- Cloud takeoff and estimating tied to project budgets, sold by custom quote: [Procore Estimating](../procore-estimating/).
 - If you mostly need PDF measuring and markups: [Bluebeam Revu](../bluebeam-revu/).
 - Concrete and masonry subs who want trade assemblies at a flat monthly price: [ScopeTakeoff](../scopetakeoff/).
 

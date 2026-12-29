@@ -55,7 +55,7 @@ A poor fit if you need offline desktop software, deep Excel database import, fie
 
 - No annual contract, no setup/implementation fee, no per-trade add-ons. Cancel from account settings; access continues through the current billing period; estimates are exportable.
 - Currency is shown as bare "$100" on USD-facing pages; confirm at checkout if you are outside the US.
-- Competitor prices in ScopeTakeoff marketing tables (STACK, PlanSwift, Procore, Buildertrend) are **vendor claims**. Cross-check our [STACK](../stack/) and [PlanSwift](../planswift/) reviews for figures we verified separately.
+- Competitor prices in ScopeTakeoff marketing tables (STACK, PlanSwift, [Procore](../procore-estimating/), Buildertrend) are **vendor claims**. Cross-check our [STACK](../stack/) and [PlanSwift](../planswift/) reviews for figures we verified separately.
 
 ## Platforms
 

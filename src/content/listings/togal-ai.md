@@ -63,6 +63,7 @@ Alternatives:
 - For browser-based AI takeoff from the makers of On-Screen Takeoff and PlanSwift, with a $1,200/yr single-seat Starter plan, see [ConstructConnect Takeoff](../constructconnect-takeoff/).
 - For cheaper browser-based AI takeoff with published prices, see [Kreo](../kreo/): AI takeoff on its Pro plan is $2,100 per user per year, and its non-AI Essential plan is $1,200.
 - For cheaper browser-based manual takeoff, see [zzTakeoff](../zztakeoff/) or [Square Takeoff](../square-takeoff/).
+- For takeoff and estimating connected to Procore budgets, see [Procore Estimating](../procore-estimating/), which lists Togal.ai among its integrations.
 - For Windows takeoff with Excel-style assemblies, see [PlanSwift](../planswift/). For PDF markups with basic measuring, see [Bluebeam Revu](../bluebeam-revu/).
 - Flooring estimators can get Togal-powered room detection inside [RFMS Measure](../rfms-measure/) Premier through its Blueprint AI add-on.
 
