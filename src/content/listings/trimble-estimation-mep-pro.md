@@ -49,6 +49,7 @@ Alternatives on this site:
 
 - Trimble's heavier electrical product, quote-only: [Trimble Accubid](../trimble-accubid/) (Accubid subscriptions include preview access to Estimation MEP Pro).
 - Other electrical estimating: [ConEst IntelliBid](../conest-intellibid/), [McCormick](../mccormick/), [Electrical Bid Manager](../electrical-bid-manager/), [TurboBid](../turbobid/).
+- Low-voltage systems (structured cabling, CCTV, access control, fire alarm): [Bidlark](../bidlark/).
 - Plumbing and mechanical piping: [FastPIPE](../fastpipe/).
 
 ## Pricing (checked December 28, 2026)
