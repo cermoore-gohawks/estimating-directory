@@ -55,6 +55,7 @@ Alternatives:
 - For cheaper roof measurement reports plus proposals with published prices, see [Roofr](../roofr/).
 - For phone-scan 3D measurements of the whole exterior (roof, siding, windows), see [Hover](../hover/).
 - For DIY roof sketching and measurement reports for small crews, see [RoofSnap](../roofsnap/) (which also syncs into AccuLynx).
+- For detailed commercial roofing takeoff and estimating from plans, including tapered insulation and standing seam metal, see [The EDGE](../the-estimating-edge/).
 
 ## Pricing (checked November 19, 2026)
 

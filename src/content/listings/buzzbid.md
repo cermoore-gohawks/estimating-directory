@@ -45,6 +45,8 @@ Commercial Division 9 subcontractors (drywall, framing, ACT, plaster/EIFS) and f
 
 A poor fit for Mac-only offices, teams that require true cloud access without hosting a Windows VM, residential contractors, and trades outside Divisions 5–10.
 
+Another Windows option for commercial drywall, painting, and related trades is [The EDGE](../the-estimating-edge/), which also covers roofing, concrete, and flooring; Estimating Edge doesn't publish its price.
+
 ## Pricing (verified November 7, 2026)
 
 | Plan | Monthly | Yearly | What's included (per vendor) |

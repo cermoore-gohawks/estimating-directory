@@ -63,6 +63,7 @@ Alternatives on this site:
 - The takeoff program it's built for: [On-Screen Takeoff](../on-screen-takeoff/). OST Plus and Professional subscriptions include Quick Bid.
 - One modern product for Div 9 at a published price, from the team that built OST and Quick Bid: [BuzzBID](../buzzbid/).
 - ConstructConnect's other Windows takeoff and estimating tool, with Excel-style assemblies: [PlanSwift](../planswift/).
+- Takeoff and estimating in one Windows program, with trade-specific databases for commercial roofing, drywall, concrete, flooring, and painting: [The EDGE](../the-estimating-edge/) (quote only).
 - Browser-based takeoff that works on a Mac: [ConstructConnect Takeoff](../constructconnect-takeoff/), [zzTakeoff](../zztakeoff/), or [STACK](../stack/).
 - Electrical and mechanical estimating with trade labor units: [Trimble Accubid](../trimble-accubid/), [McCormick](../mccormick/), or [FastPIPE](../fastpipe/).
 
