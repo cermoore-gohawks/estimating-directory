@@ -49,6 +49,7 @@ How it compares with other landscaping tools on this site:
 - [LMN](../lmn/) uses the same budget-first approach and adds deeper reporting for multi-crew companies, but starts at $297/mo plus an unpublished onboarding fee.
 - [Jobber](../jobber/) is a lighter field-service app. It handles quoting, scheduling, and invoicing for many trades but has no overhead-recovery estimating.
 - [Joist](../joist/) is the cheap option for solo operators who just need to send quotes and invoices.
+- [SingleOps](../singleops/) focuses on tree care and plant health care, linking proposals to an inventory of trees on each client's property.
 
 ## Pricing (verified December 13, 2026)
 

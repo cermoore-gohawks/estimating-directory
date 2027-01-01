@@ -53,6 +53,8 @@ Demand for this kind of tool rose in 2026. Go iLawn, for a decade the measuring 
 
 How it fits with other tools on this site: [LMN](../lmn/) and [Jobber](../jobber/) handle estimating, scheduling, and invoicing but don't measure from aerial imagery themselves. SiteRecon lists a direct Jobber integration and says its browser agent can fill measurements into LMN and Aspire. For smaller exterior or lawn crews that want manual satellite outlining built directly into a quoting CRM rather than automated commercial takeoffs, compare [QuoteIQ](../quoteiq/) (MapMeasure Pro starts on Beginner at $99.99/mo). If you bid landscape work from construction drawings instead of aerial photos, use a plan takeoff tool like [STACK](../stack/) or [PlanSwift](../planswift/).
 
+For companies that bid tree removals, pruning, and plant health care, [SingleOps](../singleops/) builds proposals from a map-based inventory of individual trees.
+
 ## Pricing (checked December 9, 2026)
 
 | Plan | Monthly | Billed annually | Users included | Credits included | Extra user |

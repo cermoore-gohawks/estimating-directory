@@ -53,6 +53,7 @@ Contractors ask about it constantly. In an r/Contractor thread ("Does anyone use
 Alternatives:
 
 - For a similar all-in-one with good/better/best proposals, see [Housecall Pro](../housecall-pro/).
+- For a tree-care-specific system with tree inventories and recurring plant health care proposals, see [SingleOps by Granum](../singleops/).
 - For a mobile-first contractor CRM that adds built-in satellite measuring (MapMeasure Pro) and job photos on Beginner ($99.99/mo), see [QuoteIQ](../quoteiq/) (from $29.99/mo, 14-day card-required trial).
 - If you want scaled on-site CAD drawings and automated material takeoffs that sync directly into Jobber quotes, see [ArcSite](../arcsite/) (Draw Basic from $10/mo yearly, Takeoff from $99/mo yearly, native Jobber integration).
 - For unlimited users priced by monthly job credits (Free plan for 1 user, paid from $29/mo), see [ServiceM8](../servicem8/).

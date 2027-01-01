@@ -27,12 +27,12 @@ verdict: "LMN is the tool landscapers most often point to when the goal is knowi
 lastVerified: 2026-11-04
 publishedAt: 2026-11-04
 affiliateUrl: ""
-description: "LMN by Granum review: landscaping estimating and job costing from $297/mo (Starter) or $648/mo (Professional), plus an unpublished onboarding fee. Pros, cons, verdict."
+description: "LMN by Granum review: budget-based landscaping estimating and job costing. Starter from $297/mo plus onboarding; Professional from $648/mo."
 ---
 
 ## What it is
 
-LMN is landscape business management software from Granum (the company also sells SingleOps for tree care). LMN says it has served landscapers since 2009 and that more than 3,000 North American landscaping companies use it; that's a vendor claim.
+LMN is landscape business management software from Granum (the company also sells [SingleOps](../singleops/) for tree care). LMN says it has served landscapers since 2009 and that more than 3,000 North American landscaping companies use it; that's a vendor claim.
 
 Its core is **budget-based estimating**. You first build an operating budget covering labor, equipment, materials, overhead, and your profit target. LMN turns that into rates, and every estimate is priced from them, so the estimator sees the expected margin before the proposal goes out. Customizable price lists and material and labor calculators sit on top, and you can load vendor material price lists.
 
