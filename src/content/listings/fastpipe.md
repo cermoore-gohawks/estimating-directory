@@ -58,6 +58,8 @@ On r/estimators, plumbing estimators recommend it for fixture counts and full pi
 
 It's not built for residential service and repair quoting. For good/better/best service quotes from a price book, see [EstimateKit](../estimatekit/) or [Joist](../joist/). For a cheaper Windows estimator aimed at residential and light commercial plumbing and electrical, compare [TurboBid](../turbobid/). For a quote-only alternative that covers plumbing, mechanical, and electrical in one system with built-in takeoff, see [McCormick](../mccormick/). If you only need counts and lengths on plans, general takeoff tools like [PlanSwift](../planswift/) or [Bluebeam Revu](../bluebeam-revu/) cost less but don't come with a piping catalog.
 
+For residential HVAC load calculations and duct design, see [Cool Calc](../cool-calc/), a browser-based Manual J, S, and D tool sold per project or by subscription.
+
 ## Pricing (checked November 15, 2026)
 
 FastEST publishes prices for a stand-alone install on a single PC or tablet. Network and shared-session licensing is quote-only.

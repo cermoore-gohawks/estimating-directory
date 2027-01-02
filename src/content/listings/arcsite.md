@@ -54,6 +54,7 @@ Compare it with other tools on this site:
 - For dedicated flooring layouts with roll-cut optimization and seam diagrams, compare [MeasureSquare](../measuresquare/) (from $54/mo Retail) or [RFMS Measure](../rfms-measure/).
 - For remote satellite-only measuring inside an all-in-one contractor CRM (no CAD drawing), see [QuoteIQ](../quoteiq/) (from $29.99/mo, MapMeasure Pro from $99.99/mo) or [SiteRecon](../siterecon/).
 - For desktop or cloud takeoff from multi-sheet commercial PDF blueprints, look at [PlanSwift](../planswift/), [Bluebeam Revu](../bluebeam-revu/), or [STACK](../stack/).
+- If you need residential HVAC load calculations rather than general drawings and takeoffs, [Cool Calc](../cool-calc/) runs Manual J, S, and D calculations from floor plans, satellite tracing, or LiDAR scans.
 
 ## Pricing (verified December 26, 2026)
 

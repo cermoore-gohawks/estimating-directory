@@ -60,6 +60,7 @@ Alternatives:
 - For a cheaper all-in-one with a free plan and an AI estimating add-on that prices from your cost book and supplier prices, see [Contractor+](../contractor-plus/).
 - For good/better/best quoting with starter trade price books, see [EstimateKit](../estimatekit/).
 - For a standalone flat-rate book you can plug into other software, see [Profit Rhino](../profit-rhino/).
+- For residential HVAC Manual J, S, and D calculations, see [Cool Calc](../cool-calc/). Cool Calc lists a Housecall Pro integration on its Pro Plus plan, which is marked beta with a waitlist.
 - Growing shops with several techs that want a deeper, quote-only platform with cheaper field-only seats should compare [FieldPulse](../fieldpulse/).
 - If you bid plumbing, mechanical, or electrical work from plans, look at [FastPIPE](../fastpipe/), [TurboBid](../turbobid/), or [Electrical Bid Manager](../electrical-bid-manager/).
 

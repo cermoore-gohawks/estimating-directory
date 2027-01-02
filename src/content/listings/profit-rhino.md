@@ -58,6 +58,7 @@ Alternatives:
 - For simpler good/better/best quoting with starter trade price books at one flat shop price, see [EstimateKit](../estimatekit/).
 - For a basic multi-trade estimate-and-invoice app, see [Joist](../joist/).
 - Plumbing, mechanical, and electrical contractors bidding from plans should look at [TurboBid](../turbobid/) or [FastPIPE](../fastpipe/) instead.
+- For residential HVAC load calculations, equipment selection, and duct design before quoting a replacement, see [Cool Calc](../cool-calc/) ($45 per project or Pro from $50 per user/mo billed annually).
 
 ## Pricing (checked November 17, 2026)
 
